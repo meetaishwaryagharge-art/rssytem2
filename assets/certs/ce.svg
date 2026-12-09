@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="CE marking">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <path id="t" d="M 28,120 A 92,92 0 0 1 212,120"/>
+    <path id="b" d="M 14,120 A 106,106 0 0 0 226,120"/>
+  </defs>
+  <circle cx="120" cy="120" r="116" fill="url(#g)"/>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <circle cx="120" cy="120" r="84" fill="#fff"/>
+  <circle cx="120" cy="120" r="78" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <g font-family="Montserrat, Arial, Helvetica, sans-serif" font-weight="700" fill="#fff" text-anchor="middle" font-size="13" letter-spacing="2.2">
+    <text><textPath href="#t" startOffset="50%">EUROPEAN CONFORMITY</textPath></text>
+    <text><textPath href="#b" startOffset="50%">CE MARKING</textPath></text>
+  </g>
+  <g fill="none" stroke="#0f172a" stroke-width="13" transform="translate(0,0)">
+    <path d="M 118,86 A 34,34 0 1 0 118,154"/>
+    <path d="M 192,86 H 148 V 154 H 192 M 148,120 H 184" transform="translate(-8,0)"/>
+  </g>
+</svg>
